@@ -19,9 +19,9 @@ class ResearchBotConfig:
     groq_api_key: str = os.getenv("GROQ_API_KEY", "")
     
     # Model settings
-    planner_model: str = os.getenv("PLANNER_MODEL", "llama-3.3-70b-versatile")
-    writer_model: str = os.getenv("WRITER_MODEL", "llama-3.3-70b-versatile")
-    search_model: str = os.getenv("SEARCH_MODEL", "llama-3.3-70b-versatile")
+    planner_model: str = os.getenv("PLANNER_MODEL", "openai/gpt-oss-120b")
+    writer_model: str = os.getenv("WRITER_MODEL", "openai/gpt-oss-120b")
+    search_model: str = os.getenv("SEARCH_MODEL", "openai/gpt-oss-120b")
     
     # Search settings
     max_searches: int = int(os.getenv("MAX_SEARCHES", "20"))
